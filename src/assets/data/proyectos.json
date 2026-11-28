@@ -5,7 +5,7 @@
          "deploy": "https://predictpr0z.netlify.app/",
          "img": "assets/images/proyectos/predict.jpg",
          "lenguajes": "SvelteKit, Node.js, Express, MongoDB, JavaScript",
-         "info": "Plataforma web de análisis deportivo orientada al fútbol que estudia el rendimiento histórico de los equipos y sus jugadores para generar probabilidades estadísticas sobre próximos encuentros. Combina el nivel de los clubes, sus resultados anteriores y su comportamiento frente a diferentes estilos defensivos. Incluye análisis de goles, resultados, córners y estadísticas individuales de jugadores. Una herramienta de entretenimiento que transforma datos deportivos en información visual para comprender mejor cada enfrentamiento."
+         "info": "Plataforma web de analisis deportivo orientada al fútbol que estudia el rendimiento histórico de los equipos y sus jugadores para generar probabilidades estadísticas sobre próximos encuentros. Combina el nivel de los clubes, sus resultados anteriores y su comportamiento frente a diferentes estilos defensivos. Incluye análisis de goles, resultados, córners y estadísticas individuales de jugadores. Una herramienta de entretenimiento que transforma datos deportivos en información visual para comprender mejor cada enfrentamiento."
        },
        {
          "id": "002",
