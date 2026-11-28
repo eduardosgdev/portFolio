@@ -1,31 +1,94 @@
-<div class="flex flex-col items-center">
-  <div class="flex flex-row justify-evenly items-center w-full">
-    <p class="bg-green-600/75 w-[33.3%] h-1"></p>
-    <h1 class="w-[33.3%] text-center text-green-600/75">Proyectos</h1>
-    <p class=" bg-green-600/75 w-[33.3%] h-1"></p>
+<section class="projects-section">
+
+  <div class="section-heading">
+    <span></span>
+    <h2>Proyectos</h2>
+    <span></span>
   </div>
-  <div class="flex flex-col gap-3 mt-6  shadow-xl text-center">
-    <div *ngFor="let item of data" class="mb-4 mx-4 bg-white rounded-xl opacity-80 hover:scale-110 duration-300">      
-      <ul class="flex flex-col gap-6 items-center mb-3 ">
-        <div>
-         <img class="w-[40vh] rounded-xl max-h-[60vh]  " [src]="item.img" alt="imagen">
-        </div> 
-        <div>
-         <li class="text-blue-600 font-medium">{{item.nombre}}</li> 
-         <div class="text-white flex flex-row justify-around mt-4 gap-6">
-          <button  class="bg-white p-1 w-24 rounded-xl text-blue-400 hover:bg-green-600/75 hover:text-white hover:scale-105 duration-300 shadow-md border-2 border-blue-400"  (click)="abrirModal1(item)">Detalles</button>
-          <button  class="bg-white p-1 w-24 rounded-xl text-blue-400  hover:bg-green-600/75 hover:text-white hover:scale-105 duration-300 shadow-md border-blue-400 border-2"  (click)="redirectDeploy(item.deploy)">visitar Web</button>
-          
-         </div>
+
+  <p class="projects-intro">
+    Una selección de proyectos en los que convierto ideas en soluciones digitales.
+  </p>
+
+  <div class="projects-grid">
+
+    <article class="project-card" *ngFor="let item of data">
+
+      <div class="project-image">
+        <img [src]="item.img" [alt]="'Vista previa de ' + item.nombre">
+
+        <div class="project-image-overlay">
+          <span>PROYECTO</span>
         </div>
-      </ul>
-    </div> 
-    <div *ngIf="mostrar" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-      <div class="bg-white p-6 rounded-xl shadow-lg max-w-lg w-full text-gray-800 relative">
-        <button class="absolute top-2 right-3 text-red-500 text-xl font-bold" (click)="cerrarModal1()">×</button>
-        <h2 class="text-xl font-semibold mb-4">Informacion del proyecto</h2>
-        <p>{{ itemSeleccionado?.info }}</p>
       </div>
+
+      <div class="project-content">
+
+        <div class="project-info">
+          <span class="project-category">DESARROLLO WEB</span>
+          <h3>{{ item.nombre }}</h3>
+        </div>
+
+        <div class="project-actions">
+          <button
+            type="button"
+            class="project-button project-button-secondary"
+            (click)="abrirModal1(item)">
+            <i class="bi bi-info-circle"></i>
+            Detalles
+          </button>
+
+          <button
+            type="button"
+            class="project-button project-button-primary"
+            (click)="redirectDeploy(item.deploy)">
+            Visitar web
+            <i class="bi bi-arrow-up-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+
+  <!-- MODAL -->
+  <div
+    *ngIf="mostrar"
+    class="project-modal"
+    (click)="cerrarModal1()">
+
+    <div
+      class="project-modal-content"
+      (click)="$event.stopPropagation()">
+
+      <button
+        type="button"
+        class="modal-close"
+        aria-label="Cerrar"
+        (click)="cerrarModal1()">
+        <i class="bi bi-x-lg"></i>
+      </button>
+
+      <div class="modal-heading">
+        <span class="modal-label">DETALLES DEL PROYECTO</span>
+        <h2>{{ itemSeleccionado?.nombre }}</h2>
+      </div>
+
+      <div class="modal-divider"></div>
+
+      <p class="modal-description">
+        {{ itemSeleccionado?.info }}
+      </p>
+
+      <div class="modal-footer">
+        <span>
+          <i class="bi bi-code-slash"></i>
+          Desarrollo web
+        </span>
+      </div>
+
     </div>
   </div>
-</div>
+
+</section>
