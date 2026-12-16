@@ -13,4 +13,9 @@ import { CommonModule } from '@angular/common';
 })
 export class AppComponent {
   title = 'portFolio';
+  mostrarModal = true;
+
+  cerrarModal() {
+    this.mostrarModal = false;
+  }
 }

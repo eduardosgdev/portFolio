@@ -5,7 +5,6 @@
 
 .profile-section {
     width: 100%;
-    max-width: 1200px;
     margin: 0 auto;
     padding: 45px 24px 70px;
     box-sizing: border-box;
@@ -111,7 +110,7 @@
   }
   
   .about-text {
-    color: #aab8ca;
+    color: #d8d9db;
     font-size: 15px;
     line-height: 1.95;
     text-align: justify;

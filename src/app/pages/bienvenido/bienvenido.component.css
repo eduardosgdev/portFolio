@@ -21,7 +21,7 @@
 .hero-image {
   position: relative;
   width: 100%;
-  max-width: 1200px;
+  max-width: full;
   min-height: 530px;
   overflow: hidden;
   border-radius: 18px;
